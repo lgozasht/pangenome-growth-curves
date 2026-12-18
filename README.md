@@ -1,5 +1,5 @@
 # pangenome-growth-curves
-Python script for calculating and plotting pangenome growth curves. Fits heaps power law model to pangenome growth.
+Python script for calculating and plotting pangenome growth curves. Fits heaps power law models to pangenome growth.
 
 Example Usage:
 ```
