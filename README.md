@@ -10,6 +10,6 @@ Example Usage:
 
 ```
 
-Example of growth.tsv is provided. This file can easily be produced using panacus (https://github.com/codialab/panacus)
+Example growth.tsv files are provided in units of base pairs (bp) and nodes for multiple existing pangenomes. These files can be produced from pangenomes using panacus (https://github.com/codialab/panacus).
 
 
